@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Heavy MS structural and bucket wheel style fabrication blueprint">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E2329"/>
+      <stop offset="100%" stop-color="#12151A"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#C5CBD1" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+  <!-- Heavy Bucket-Wheel Assembly Technical Illustration -->
+  <g transform="translate(275, 290)">
+    <circle cx="0" cy="0" r="138" fill="none" stroke="#68737D" stroke-width="14"/>
+    <circle cx="0" cy="0" r="118" fill="none" stroke="#C5CBD1" stroke-width="4" stroke-dasharray="14 8"/>
+    <circle cx="0" cy="0" r="52" fill="#2A323B" stroke="#C5CBD1" stroke-width="5"/>
+    <circle cx="0" cy="0" r="22" fill="#15191E" stroke="#F47721" stroke-width="4"/>
+    <!-- Radial Spokes -->
+    <g stroke="#C5CBD1" stroke-width="8">
+      <line x1="0" y1="-52" x2="0" y2="-130"/>
+      <line x1="0" y1="52" x2="0" y2="130"/>
+      <line x1="-52" y1="0" x2="-130" y2="0"/>
+      <line x1="52" y1="0" x2="130" y2="0"/>
+      <line x1="37" y1="-37" x2="92" y2="-92"/>
+      <line x1="-37" y1="37" x2="-92" y2="92"/>
+      <line x1="-37" y1="-37" x2="-92" y2="-92"/>
+      <line x1="37" y1="37" x2="92" y2="92"/>
+    </g>
+    <!-- Excavator Bucket Profiles -->
+    <g fill="#38414B" stroke="#F47721" stroke-width="3">
+      <polygon points="-24,-138 24,-138 30,-172 -18,-166"/>
+      <polygon points="88,-112 122,-78 148,-102 106,-132"/>
+      <polygon points="138,-24 138,24 172,30 166,-18"/>
+      <polygon points="112,88 78,122 102,148 132,106"/>
+      <polygon points="24,138 -24,138 -30,172 18,166"/>
+      <polygon points="-88,112 -122,78 -148,102 -106,132"/>
+      <polygon points="-138,24 -138,-24 -172,-30 -166,18"/>
+      <polygon points="-112,-88 -78,-122 -102,-148 -132,-106"/>
+    </g>
+  </g>
+  <!-- Heavy Gusseted I-Beam Structural Side Detail -->
+  <g transform="translate(525, 165)">
+    <rect x="0" y="0" width="185" height="24" fill="#4A545E" stroke="#C5CBD1" stroke-width="2"/>
+    <rect x="0" y="216" width="185" height="24" fill="#4A545E" stroke="#C5CBD1" stroke-width="2"/>
+    <rect x="80" y="24" width="25" height="192" fill="#2A323B" stroke="#C5CBD1" stroke-width="2"/>
+    <!-- Gusset Plates & Bolts -->
+    <rect x="28" y="106" width="129" height="28" fill="#F47721" fill-opacity="0.22" stroke="#F47721" stroke-width="2"/>
+    <g fill="#F47721">
+      <circle cx="42" cy="120" r="4"/>
+      <circle cx="62" cy="120" r="4"/>
+      <circle cx="123" cy="120" r="4"/>
+      <circle cx="143" cy="120" r="4"/>
+    </g>
+  </g>
+  <rect x="260" y="54" width="280" height="26" rx="4" fill="#20252B" stroke="#68737D"/>
+  <text x="400" y="72" text-anchor="middle" font-family="Barlow, Arial, sans-serif" font-size="12" font-weight="700" fill="#C5CBD1" letter-spacing="1.4">HEAVY MS FABRICATION CONCEPT</text>
+  <text x="400" y="546" text-anchor="middle" font-family="Barlow, Arial, sans-serif" font-size="12" font-weight="600" fill="#8E98A2" letter-spacing="2">ILLUSTRATIVE SCHEMATIC &#8226; NOT A SITE PHOTO</text>
+</svg>

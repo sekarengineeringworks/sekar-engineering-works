@@ -1,0 +1,326 @@
+{
+  "brand": {
+    "name": "Sekar Engineering Works",
+    "shortName": "SEKAR ENGINEERING",
+    "tagline": "MS Fabrication • Vadalur",
+    "location": "Vadalur, Tamil Nadu, India",
+    "experienceBadge": "25+ Years Experience"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "gallery": "Design Gallery",
+    "industrial": "Industrial Experience",
+    "rentals": "Equipment Rental",
+    "contact": "Contact Us",
+    "whatsappCta": "WhatsApp Enquiry",
+    "callNow": "Call Now",
+    "languageLabel": "தமிழ்",
+    "lightMode": "Light",
+    "darkMode": "Dark",
+    "switchTheme": "Toggle theme",
+    "switchLang": "Switch to Tamil",
+    "menuOpen": "Open navigation menu",
+    "menuClose": "Close navigation menu"
+  },
+  "common": {
+    "enquireNow": "Enquire on WhatsApp",
+    "callToEnquire": "Call to Enquire",
+    "emailUs": "Email Us",
+    "viewAll": "View All",
+    "learnMore": "Learn More",
+    "viewServices": "Explore Services",
+    "viewGallery": "Browse Design Gallery",
+    "contactUs": "Contact Us",
+    "actualPhoto": "Actual Workshop Photo",
+    "sampleDesign": "Sample Design",
+    "illustrativeBlueprint": "Illustrative Design",
+    "modernStyle": "Modern",
+    "traditionalStyle": "Traditional",
+    "industrialStyle": "Industrial",
+    "homeBreadcrumb": "Home",
+    "disclaimerTitle": "Important Note on Images",
+    "sampleNotice": "Items marked \"Sample Design\" or \"Illustrative Design\" are reference designs shown to help you choose a style — they are not represented as completed projects by Sekar Engineering Works. Items marked \"Actual Workshop Photo\" are genuine photographs from our Vadalur workshop.",
+    "nlcNotice": "Past contractor experience: References to Neyveli Lignite Corporation (NLC) reflect the owner's past contractor work and engineering experience. They do not imply current endorsement, sponsorship, or official partnership with NLC."
+  },
+  "home": {
+    "kicker": "Vadalur • MS Metal Fabrication & Engineering",
+    "headlinePart1": "Quality Fabrication.",
+    "headlinePart2": "Trusted Experience.",
+    "supporting": "Your trusted workshop for MS fabrication, gates, grills, sheds, welding, and engineering solutions — backed by more than 25 years of hands-on experience in Vadalur, Tamil Nadu.",
+    "statExperienceValue": "25+",
+    "statExperienceLabel": "Years Experience",
+    "statServicesValue": "5",
+    "statServicesLabel": "Core Service Divisions",
+    "statDesignsValue": "2",
+    "statDesignsLabel": "Modern & Traditional Styles",
+    "statLocationValue": "Vadalur",
+    "statLocationLabel": "Tamil Nadu, India",
+    "directEnquiryLabel": "Direct Phone & WhatsApp",
+    "stripExperienceTitle": "25+ Years",
+    "stripExperienceSub": "Engineering & MS fabrication",
+    "stripIndustrialTitle": "Heavy Fabrication",
+    "stripIndustrialSub": "Past NLC contractor experience",
+    "stripDesignsTitle": "Custom Designs",
+    "stripDesignsSub": "Modern & traditional styles",
+    "stripRentalsTitle": "Machine Rentals",
+    "stripRentalsSub": "Welding, grinding & cutting",
+    "introEyebrow": "Our Workshop",
+    "introTitle": "Built on Practical Workmanship & Honest Steel",
+    "introText": "Sekar Engineering Works serves homeowners, building contractors, commercial spaces, and local workshops around Vadalur. From custom main gates and safety grill doors to structural sheds, welding, and heavy mild-steel fabrication, every piece is measured carefully, welded solidly, and finished cleanly.",
+    "introPoints": [
+      "Strong mild-steel (MS) fabrication tailored to your exact measurements",
+      "Both contemporary modern lines and classic traditional South Indian patterns",
+      "In-house welding, grinding, cutting, drilling, and manual bending equipment",
+      "Direct communication with the experienced workshop owner"
+    ],
+    "servicesEyebrow": "What We Do",
+    "servicesTitle": "Fabrication & Workshop Services",
+    "servicesSubtitle": "Complete mild-steel fabrication solutions for residential, commercial, and industrial needs.",
+    "galleryEyebrow": "Visual Catalogue",
+    "galleryTitle": "Featured Designs & Workshop Work",
+    "gallerySubtitle": "Explore sample gate, grill, and shed designs alongside genuine photographs from our Vadalur workshop.",
+    "industrialBannerEyebrow": "Heavy Engineering Background",
+    "industrialBannerTitle": "Experience That Extends Beyond Everyday Fabrication",
+    "industrialBannerText": "Our 25+ years of engineering experience includes the owner's past contractor work associated with Neyveli Lignite Corporation (NLC), including Bucket Wheel Excavator-related fabrication.",
+    "ctaTitle": "Planning a Gate, Grill, Shed, or Custom Steel Work?",
+    "ctaSubtitle": "Call or message us on WhatsApp with your approximate size or design reference to discuss requirements directly."
+  },
+  "about": {
+    "bannerTitle": "About Sekar Engineering Works",
+    "bannerSubtitle": "Over 25 years of dedicated mild-steel fabrication, welding, and engineering workmanship in Vadalur, Tamil Nadu.",
+    "storyEyebrow": "Our Background",
+    "storyTitle": "Hands-On Fabrication Built to Last",
+    "storyP1": "Based in Vadalur, Tamil Nadu, Sekar Engineering Works is a mild-steel (MS) fabrication and engineering workshop led by over 25 years of practical field and workshop experience.",
+    "storyP2": "We work closely with homeowners, building contractors, commercial shop owners, industrial teams, and nearby workshops — providing reliable fabrication, repair, modification, welding, grinding, cutting, and selected machine rentals.",
+    "storyP3": "Before starting and growing everyday residential and commercial fabrication in Vadalur, the owner gained valuable past contractor experience associated with Neyveli Lignite Corporation (NLC), particularly involving Bucket Wheel Excavator-related fabrication work.",
+    "valuesEyebrow": "How We Work",
+    "valuesTitle": "Values Behind Every Weld",
+    "values": [
+      {
+        "title": "Solid Workmanship",
+        "text": "Clean joints, accurate alignment, and proper material thickness so gates, grills, and sheds stay strong for years."
+      },
+      {
+        "title": "Reliable Delivery",
+        "text": "Clear communication on scope, realistic timelines, and honest guidance suited to your site and budget."
+      },
+      {
+        "title": "Customer Satisfaction",
+        "text": "Flexible modern and traditional design options built to match the look and security needs of your property."
+      },
+      {
+        "title": "Safety & Durability",
+        "text": "Practical structural support, sturdy locking arrangements, and dependable fabrication practices."
+      }
+    ],
+    "workshopEyebrow": "Inside Our Workshop",
+    "workshopTitle": "Genuine Workshop Photographs",
+    "workshopSubtitle": "A real look at our fabrication bay, owner at work, and machinery in Vadalur."
+  },
+  "services": {
+    "bannerTitle": "Our Services",
+    "bannerSubtitle": "End-to-end mild-steel fabrication, gate & grill works, sheds, industrial steelwork, and workshop machining in Vadalur.",
+    "categories": [
+      {
+        "id": "gates",
+        "code": "Category A",
+        "title": "Gate Fabrication",
+        "description": "Custom-built mild-steel main entrance gates engineered for smooth operation, long-term weather durability, and lasting visual appeal in both modern and traditional styles.",
+        "items": [
+          "Main entrance gates",
+          "Sliding gates",
+          "Swing gates",
+          "Custom MS gates",
+          "Modern & traditional designs"
+        ]
+      },
+      {
+        "id": "grills",
+        "code": "Category B",
+        "title": "Grill, Door & Railing Works",
+        "description": "Protective and decorative mild-steel grills, safety doors, and sturdy railings fabricated cleanly for homes, apartments, and commercial buildings.",
+        "items": [
+          "Grill doors",
+          "Window grills",
+          "Balcony grills",
+          "Staircase railings",
+          "Safety grills"
+        ]
+      },
+      {
+        "id": "sheds",
+        "code": "Category C",
+        "title": "Shed Fabrication",
+        "description": "Well-braced MS truss and column sheds designed for reliable shelter against sun and rain across residential, parking, workshop, and industrial sites.",
+        "items": [
+          "Residential sheds",
+          "Parking sheds",
+          "Workshop sheds",
+          "Industrial sheds"
+        ]
+      },
+      {
+        "id": "industrial",
+        "code": "Category D",
+        "title": "General & Industrial Fabrication",
+        "description": "Custom structural mild-steel work, repair and modification jobs, and heavy fabrication requirements supported by 25+ years of engineering experience.",
+        "items": [
+          "MS fabrication",
+          "Structural fabrication",
+          "Custom metal works",
+          "Repair & modification work",
+          "Heavy fabrication"
+        ]
+      },
+      {
+        "id": "workshop",
+        "code": "Category E",
+        "title": "Workshop Services",
+        "description": "Practical on-site and in-workshop metalworking support including arc welding, surface grinding, precision cutting, drilling, and manual bending.",
+        "items": [
+          "Welding",
+          "Grinding",
+          "Metal cutting",
+          "Drilling & flat-bar bending"
+        ]
+      }
+    ],
+    "targetUsersEyebrow": "Who We Serve",
+    "targetUsersTitle": "Solutions for Every Customer Type",
+    "targetUsers": [
+      { "group": "Homeowners", "needs": "Main gates, grill doors, window grills, balcony & staircase railings" },
+      { "group": "Building Contractors", "needs": "Sheds, structural steelwork, and general MS fabrication" },
+      { "group": "Commercial Customers", "needs": "Gates, partitions, shutters, and custom mild-steel work" },
+      { "group": "Industrial Customers", "needs": "Heavy fabrication, repairs, and engineering support" },
+      { "group": "Local Workshops", "needs": "Welding, grinding, and cutting machine rentals" },
+      { "group": "Local Customers", "needs": "Everyday welding repairs and quick metalworking services" }
+    ]
+  },
+  "gallery": {
+    "bannerTitle": "Design Gallery",
+    "bannerSubtitle": "Browse modern and traditional fabrication design references alongside real photographs from our Vadalur workshop.",
+    "allCategories": "All Categories",
+    "allStyles": "All Styles",
+    "styleFilterLabel": "Style:",
+    "showingCount": "Showing",
+    "itemsLabel": "items",
+    "clickToPreview": "Click to preview",
+    "enquireThisDesign": "Enquire About This Design",
+    "closePreview": "Close preview",
+    "noResults": "No items match the selected filter. Try choosing another category or style.",
+    "categories": {
+      "main-gates": "Main Gates",
+      "grill-doors": "Grill Doors",
+      "window-grills": "Window Grills",
+      "sheds": "Shed Designs",
+      "railings": "Staircase & Railings",
+      "industrial": "Industrial Fabrication",
+      "custom": "Custom Fabrication",
+      "workshop": "Workshop Photos"
+    }
+  },
+  "industrial": {
+    "bannerTitle": "Industrial Experience",
+    "bannerSubtitle": "Heavy mild-steel fabrication and engineering experience built over more than 25 years, including past NLC contractor work.",
+    "highlightEyebrow": "Proven Field Background",
+    "highlightTitle": "Past Contractor Experience with Neyveli Lignite Corporation (NLC)",
+    "highlightP1": "A defining pillar of Sekar Engineering Works is the owner's extensive hands-on engineering background spanning more than 25 years. This includes past contractor experience associated with Neyveli Lignite Corporation (NLC).",
+    "highlightP2": "In particular, this experience includes fabrication work related to Bucket Wheel Excavators — demanding accuracy, strong weld integrity, thick-plate handling, and disciplined industrial execution.",
+    "highlightP3": "Today, that same engineering mindset guides our structural fabrication, heavy MS work, repairs, and everyday residential projects in Vadalur.",
+    "capabilitiesEyebrow": "Capabilities",
+    "capabilitiesTitle": "Heavy & Structural Engineering Strengths",
+    "capabilities": [
+      {
+        "title": "Bucket Wheel Excavator-Related Fabrication",
+        "text": "Past contractor familiarity with heavy-duty mild-steel fabrication tasks associated with large-scale mining equipment."
+      },
+      {
+        "title": "Heavy MS Plate & Frame Fabrication",
+        "text": "Custom base frames, structural supports, sturdy worktables, brackets, and industrial-grade steel assemblies."
+      },
+      {
+        "title": "Structural Welding & Repairs",
+        "text": "Dependable arc welding, reinforcement, cutting, and modification of damaged or worn industrial steel components."
+      },
+      {
+        "title": "Disciplined Workshop Standards",
+        "text": "Measurement-first layout, solid weld penetration, and practical finishing for safe long-term service."
+      }
+    ],
+    "noteTitle": "Factual Experience Statement",
+    "noteText": "No confidential project drawings, client logos, or restricted site images are displayed here. Only factual past-experience information and general workshop photographs are published. NLC is mentioned solely to describe past contractor experience and not to imply current endorsement or sponsorship."
+  },
+  "rentals": {
+    "bannerTitle": "Equipment Rental",
+    "bannerSubtitle": "Selected workshop machines available for rental in and around Vadalur. Please contact us directly to confirm availability and rates.",
+    "availabilityNotice": "Rental rates, deposit terms, and current machine availability are confirmed directly by phone or WhatsApp before pickup.",
+    "machines": [
+      {
+        "id": "welding-machine",
+        "name": "Welding Machine",
+        "badge": "Illustrative Design",
+        "description": "Electric arc welding machine suitable for on-site MS fabrication, gate repairs, frame assembly, and general welding tasks.",
+        "specs": ["Arc welding support", "On-site & workshop jobs", "Confirm cable length & phase on call"]
+      },
+      {
+        "id": "grinding-machine",
+        "name": "Grinding Machine",
+        "badge": "Illustrative Design",
+        "description": "Angle grinding machine for smoothing weld seams, surface preparation, rust removal, and finishing fabricated mild-steel work.",
+        "specs": ["Weld seam finishing", "Edge & surface prep", "Confirm disc size availability"]
+      },
+      {
+        "id": "cutting-machine",
+        "name": "Cutting Machine",
+        "badge": "Actual Workshop Photo",
+        "description": "Heavy-duty metal cutting machine for accurate sizing of MS pipes, angles, flats, and structural sections during fabrication projects.",
+        "specs": ["Straight & angle cuts", "MS rods, flats & frames", "Confirm machine type on call"]
+      }
+    ],
+    "howToRentTitle": "How to Enquire About a Rental",
+    "howToRentSteps": [
+      "Call or message either workshop phone number with the machine you need.",
+      "Share your required dates and approximate job location near Vadalur.",
+      "Confirm current availability, rental rate, and pickup/return timing directly."
+    ]
+  },
+  "contact": {
+    "bannerTitle": "Contact Us",
+    "bannerSubtitle": "Get in touch directly by phone, WhatsApp, or email for fabrication enquiries, design references, and equipment rentals.",
+    "businessLabel": "Workshop Name",
+    "locationLabel": "Location",
+    "locationNote": "Exact street address and Google Maps pin will be published once formally confirmed. Call us for direct directions when visiting.",
+    "phoneLabel": "Phone & WhatsApp",
+    "phoneNote": "Tap to call directly or start a WhatsApp chat with a prefilled enquiry message. Both numbers are listed for WhatsApp enquiries.",
+    "emailLabel": "Email Address",
+    "emailNote": "Send us your measurements, sketches, or reference photos by email.",
+    "staticNoteTitle": "Direct Contact — Faster Response",
+    "staticNoteText": "This Version 1 showcase connects you straight to our workshop through Phone, WhatsApp, and Email with no sign-up or web form delays.",
+    "quickMessageTitle": "Start a Quick WhatsApp Enquiry",
+    "quickMessageSubtitle": "Choose a topic below to open WhatsApp with a ready-made message.",
+    "quickTopics": [
+      { "label": "Main Gate / Sliding Gate", "msg": "Hello Sekar Engineering Works, I would like to enquire about a Main Gate / Sliding Gate fabrication." },
+      { "label": "Grill Door / Window Grill", "msg": "Hello Sekar Engineering Works, I would like to enquire about Grill Door / Window Grill work." },
+      { "label": "Shed Fabrication", "msg": "Hello Sekar Engineering Works, I would like to enquire about Shed Fabrication." },
+      { "label": "Industrial / Custom MS Work", "msg": "Hello Sekar Engineering Works, I would like to enquire about Custom / Industrial MS Fabrication." },
+      { "label": "Machine Rental", "msg": "Hello Sekar Engineering Works, I would like to check availability and rates for Equipment Rental." }
+    ],
+    "numberSelectorLabel": "Choose number:"
+  },
+  "footer": {
+    "description": "Trusted mild-steel (MS) fabrication, gates, grills, sheds, welding, industrial fabrication, and selected machine rentals in Vadalur, Tamil Nadu.",
+    "quickLinks": "Quick Links",
+    "servicesHeading": "Key Services",
+    "contactHeading": "Contact Details",
+    "copyright": "Sekar Engineering Works. All rights reserved.",
+    "footerNote": "Sample design references are clearly labeled and separate from actual workshop photographs."
+  },
+  "whatsappMessages": {
+    "general": "Hello Sekar Engineering Works, I would like to enquire about your fabrication services.",
+    "service": "Hello Sekar Engineering Works, I would like to enquire about: ",
+    "gallery": "Hello Sekar Engineering Works, I am interested in this design reference: ",
+    "rental": "Hello Sekar Engineering Works, I would like to check rental availability and rates for: "
+  }
+}

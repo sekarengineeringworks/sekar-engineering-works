@@ -1,0 +1,23 @@
+{
+  "name": "sekar-engineering-works",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Sekar Engineering Works - MS metal fabrication and engineering workshop in Vadalur, Tamil Nadu.",
+  "homepage": "https://sekarengineeringworks.github.io/sekar-engineering-works/",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^0.469.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.5"
+  }
+}

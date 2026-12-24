@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Modern MS sliding main gate elevation blueprint">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E252D"/>
+      <stop offset="100%" stop-color="#13181E"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A545E"/>
+      <stop offset="100%" stop-color="#293038"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C87A40"/>
+      <stop offset="100%" stop-color="#8B4F24"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#C5CBD1" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+  <!-- Ground & Track -->
+  <rect x="60" y="476" width="680" height="10" fill="#3D4650"/>
+  <rect x="90" y="472" width="620" height="4" fill="#F47721"/>
+  <!-- Left & Right Compound Pillars -->
+  <rect x="85" y="160" width="68" height="316" fill="#2D353E" stroke="#68737D" stroke-width="2"/>
+  <rect x="78" y="148" width="82" height="16" fill="#4A545E"/>
+  <circle cx="119" cy="138" r="8" fill="#F47721" opacity="0.9"/>
+  <rect x="647" y="160" width="68" height="316" fill="#2D353E" stroke="#68737D" stroke-width="2"/>
+  <rect x="640" y="148" width="82" height="16" fill="#4A545E"/>
+  <circle cx="681" cy="138" r="8" fill="#F47721" opacity="0.9"/>
+  <!-- Main Sliding Gate Outer Frame -->
+  <rect x="160" y="182" width="480" height="278" fill="none" stroke="#C5CBD1" stroke-width="8"/>
+  <rect x="168" y="190" width="464" height="262" fill="#181D23"/>
+  <!-- Horizontal MS Slats -->
+  <g fill="url(#steel)" stroke="#111519" stroke-width="1.5">
+    <rect x="172" y="198" width="456" height="20"/>
+    <rect x="172" y="226" width="456" height="20"/>
+    <rect x="172" y="254" width="456" height="20"/>
+    <rect x="172" y="310" width="456" height="20"/>
+    <rect x="172" y="338" width="456" height="20"/>
+    <rect x="172" y="366" width="456" height="20"/>
+    <rect x="172" y="394" width="456" height="20"/>
+    <rect x="172" y="422" width="456" height="20"/>
+  </g>
+  <!-- Feature Accent Louver Band -->
+  <rect x="172" y="282" width="456" height="20" fill="url(#wood)"/>
+  <!-- Vertical Divider Post & Handle -->
+  <rect x="462" y="190" width="10" height="262" fill="#3C454E"/>
+  <rect x="444" y="294" width="6" height="72" rx="2" fill="#F47721"/>
+  <!-- Sliding Rollers -->
+  <circle cx="215" cy="466" r="7" fill="#C5CBD1" stroke="#20252B" stroke-width="2"/>
+  <circle cx="585" cy="466" r="7" fill="#C5CBD1" stroke="#20252B" stroke-width="2"/>
+  <!-- Slide Direction Arrow -->
+  <g stroke="#F47721" stroke-width="2.5" fill="none">
+    <line x1="290" y1="518" x2="510" y2="518"/>
+    <polyline points="496,508 510,518 496,528"/>
+  </g>
+  <!-- Dimension Ticks -->
+  <g stroke="#8E98A2" stroke-width="1.5" stroke-dasharray="4 4">
+    <line x1="160" y1="108" x2="640" y2="108"/>
+    <line x1="160" y1="98" x2="160" y2="174"/>
+    <line x1="640" y1="98" x2="640" y2="174"/>
+  </g>
+  <rect x="330" y="94" width="140" height="26" rx="4" fill="#20252B" stroke="#68737D"/>
+  <text x="400" y="112" text-anchor="middle" font-family="Barlow, Arial, sans-serif" font-size="12" font-weight="700" fill="#C5CBD1" letter-spacing="1.5">MODERN SLIDING</text>
+  <text x="400" y="556" text-anchor="middle" font-family="Barlow, Arial, sans-serif" font-size="12" font-weight="600" fill="#8E98A2" letter-spacing="2">MS ELEVATION &#8226; REFERENCE DRAWING</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Custom MS steel partition and mezzanine frame blueprint">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E252D"/>
+      <stop offset="100%" stop-color="#14191F"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#C5CBD1" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+  <!-- Floor Line -->
+  <rect x="85" y="468" width="630" height="10" fill="#3C4650"/>
+  <!-- Outer Structural Frame -->
+  <rect x="130" y="128" width="540" height="340" fill="#171C22" stroke="#C5CBD1" stroke-width="8"/>
+  <!-- Mezzanine Deck Beam -->
+  <rect x="130" y="290" width="540" height="18" fill="#F47721"/>
+  <!-- Upper Glass-Steel Grid Partition -->
+  <g stroke="#C5CBD1" stroke-width="4">
+    <line x1="265" y1="128" x2="265" y2="290"/>
+    <line x1="400" y1="128" x2="400" y2="290"/>
+    <line x1="535" y1="128" x2="535" y2="290"/>
+    <line x1="130" y1="208" x2="670" y2="208"/>
+  </g>
+  <!-- Lower Bay Columns & Doorway -->
+  <g stroke="#C5CBD1" stroke-width="4">
+    <line x1="265" y1="308" x2="265" y2="468"/>
+    <line x1="400" y1="308" x2="400" y2="468"/>
+    <line x1="535" y1="308" x2="535" y2="468"/>
+  </g>
+  <!-- Diagonal Cross Bracing -->
+  <g stroke="#F47721" stroke-width="3" stroke-opacity="0.75">
+    <line x1="134" y1="312" x2="261" y2="464"/>
+    <line x1="261" y1="312" x2="134" y2="464"/>
+    <line x1="539" y1="312" x2="666" y2="464"/>
+    <line x1="666" y1="312" x2="539" y2="464"/>
+  </g>
+  <!-- Center Custom Arch Double Door Outline -->
+  <rect x="295" y="346" width="210" height="122" fill="#232A32" stroke="#F47721" stroke-width="3"/>
+  <rect x="394" y="388" width="4" height="36" fill="#F47721"/>
+  <rect x="402" y="388" width="4" height="36" fill="#F47721"/>
+  <rect x="276" y="64" width="248" height="26" rx="4" fill="#20252B" stroke="#68737D"/>
+  <text x="400" y="82" text-anchor="middle" font-family="Barlow, Arial, sans-serif" font-size="12" font-weight="700" fill="#C5CBD1" letter-spacing="1.4">CUSTOM PARTITION &amp; FRAME</text>
+  <text x="400" y="538" text-anchor="middle" font-family="Barlow, Arial, sans-serif" font-size="12" font-weight="600" fill="#8E98A2" letter-spacing="2">CUSTOM MS FABRICATION &#8226; REFERENCE DRAWING</text>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Traditional ornamental MS double swing gate elevation blueprint">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#221E1B"/>
+      <stop offset="100%" stop-color="#14161A"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#C5CBD1" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+  <!-- Pillars -->
+  <rect x="92" y="170" width="64" height="308" fill="#32383F" stroke="#68737D" stroke-width="2"/>
+  <rect x="84" y="156" width="80" height="16" fill="#515962"/>
+  <rect x="644" y="170" width="64" height="308" fill="#32383F" stroke="#68737D" stroke-width="2"/>
+  <rect x="636" y="156" width="80" height="16" fill="#515962"/>
+  <!-- Ground -->
+  <rect x="60" y="478" width="680" height="10" fill="#3D4650"/>
+  <!-- Arched Double Swing Gate Frame -->
+  <path d="M164 468 V215 Q280 120 398 120 V468 Z" fill="#181B20" stroke="#C5CBD1" stroke-width="6"/>
+  <path d="M636 468 V215 Q520 120 402 120 V468 Z" fill="#181B20" stroke="#C5CBD1" stroke-width="6"/>
+  <!-- Lower Solid Steel Kick Panels -->
+  <rect x="170" y="370" width="222" height="92" fill="#2A3036" stroke="#68737D" stroke-width="2"/>
+  <rect x="408" y="370" width="222" height="92" fill="#2A3036" stroke="#68737D" stroke-width="2"/>
+  <rect x="184" y="384" width="194" height="64" fill="none" stroke="#F47721" stroke-opacity="0.7" stroke-width="2"/>
+  <rect x="422" y="384" width="194" height="64" fill="none" stroke="#F47721" stroke-opacity="0.7" stroke-width="2"/>
+  <!-- Vertical Spears Left & Right -->
+  <g stroke="#C5CBD1" stroke-width="4">
+    <line x1="205" y1="370" x2="205" y2="190"/>
+    <line x1="242" y1="370" x2="242" y2="168"/>
+    <line x1="280" y1="370" x2="280" y2="152"/>
+    <line x1="318" y1="370" x2="318" y2="140"/>
+    <line x1="355" y1="370" x2="355" y2="132"/>
+    <line x1="445" y1="370" x2="445" y2="132"/>
+    <line x1="482" y1="370" x2="482" y2="140"/>
+    <line x1="520" y1="370" x2="520" y2="152"/>
+    <line x1="558" y1="370" x2="558" y2="168"/>
+    <line x1="595" y1="370" x2="595" y2="190"/>
+  </g>
+  <!-- Spear Finials -->
+  <g fill="#F47721">
+    <polygon points="205,176 200,192 210,192"/>
+    <polygon points="242,154 237,170 247,170"/>
+    <polygon points="280,138 275,154 285,154"/>
+    <polygon points="318,126 313,142 323,142"/>
+    <polygon points="355,118 350,134 360,134"/>
+    <polygon points="445,118 440,134 450,134"/>
+    <polygon points="482,126 477,142 487,142"/>
+    <polygon points="520,138 515,154 525,154"/>
+    <polygon points="558,154 553,170 563,170"/>
+    <polygon points="595,176 590,192 600,192"/>
+  </g>
+  <!-- Center Ornamental Rosettes -->
+  <g fill="none" stroke="#F47721" stroke-width="3">
+    <circle cx="280" cy="275" r="46"/>
+    <circle cx="280" cy="275" r="22"/>
+    <circle cx="520" cy="275" r="46"/>
+    <circle cx="520" cy="275" r="22"/>
+    <path d="M235 275 Q280 230 325 275 Q280 320 235 275Z"/>
+    <path d="M475 275 Q520 230 565 275 Q520 320 475 275Z"/>
+  </g>
+  <!-- Center Latch -->
+  <rect x="382" y="295" width="36" height="44" rx="4" fill="#2A3036" stroke="#F47721" stroke-width="2"/>
+  <circle cx="400" cy="317" r="5" fill="#F47721"/>
+  <rect x="315" y="70" width="170" height="26" rx="4" fill="#20252B" stroke="#68737D"/>
+  <text x="400" y="88" text-anchor="middle" font-family="Barlow, Arial, sans-serif" font-size="12" font-weight="700" fill="#C5CBD1" letter-spacing="1.4">TRADITIONAL SWING</text>
+  <text x="400" y="550" text-anchor="middle" font-family="Barlow, Arial, sans-serif" font-size="12" font-weight="600" fill="#8E98A2" letter-spacing="2">ORNAMENTAL MS GATE &#8226; REFERENCE DRAWING</text>
+</svg>
