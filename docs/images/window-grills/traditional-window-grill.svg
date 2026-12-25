@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Traditional scrollwork MS window grill blueprint">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#221F1C"/>
+      <stop offset="100%" stop-color="#14171B"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#C5CBD1" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+  <!-- Frame -->
+  <rect x="155" y="120" width="490" height="340" rx="6" fill="#2A3037" stroke="#68737D" stroke-width="3"/>
+  <rect x="178" y="142" width="444" height="296" fill="#171B20" stroke="#C5CBD1" stroke-width="6"/>
+  <!-- Vertical Bars -->
+  <g stroke="#C5CBD1" stroke-width="4.5">
+    <line x1="252" y1="142" x2="252" y2="438"/>
+    <line x1="326" y1="142" x2="326" y2="438"/>
+    <line x1="400" y1="142" x2="400" y2="438"/>
+    <line x1="474" y1="142" x2="474" y2="438"/>
+    <line x1="548" y1="142" x2="548" y2="438"/>
+  </g>
+  <!-- Horizontal Bands -->
+  <g stroke="#C5CBD1" stroke-width="5">
+    <line x1="178" y1="216" x2="622" y2="216"/>
+    <line x1="178" y1="364" x2="622" y2="364"/>
+  </g>
+  <!-- Classic S-Scroll Decorative Patterns -->
+  <g fill="none" stroke="#F47721" stroke-width="3.5">
+    <circle cx="215" cy="290" r="24"/>
+    <circle cx="289" cy="290" r="24"/>
+    <circle cx="363" cy="290" r="24"/>
+    <circle cx="437" cy="290" r="24"/>
+    <circle cx="511" cy="290" r="24"/>
+    <circle cx="585" cy="290" r="24"/>
+    <path d="M185 180 Q215 150 245 180 T305 180 T365 180 T425 180 T485 180 T545 180 T615 180"/>
+    <path d="M185 400 Q215 430 245 400 T305 400 T365 400 T425 400 T485 400 T545 400 T615 400"/>
+  </g>
+  <rect x="292" y="66" width="216" height="26" rx="4" fill="#20252B" stroke="#68737D"/>
+  <text x="400" y="84" text-anchor="middle" font-family="Barlow, Arial, sans-serif" font-size="12" font-weight="700" fill="#C5CBD1" letter-spacing="1.4">TRADITIONAL SCROLL</text>
+  <text x="400" y="544" text-anchor="middle" font-family="Barlow, Arial, sans-serif" font-size="12" font-weight="600" fill="#8E98A2" letter-spacing="2">ORNAMENTAL WINDOW GRILL &#8226; REFERENCE DRAWING</text>
+</svg>
